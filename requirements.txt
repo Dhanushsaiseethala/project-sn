@@ -1,0 +1,11 @@
+streamlit
+pandas
+requests
+networkx
+matplotlib
+numpy
+nodevectors
+hdbscan
+scikit-learn
+networkx==2.8.8
+gensim
